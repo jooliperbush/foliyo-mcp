@@ -84,7 +84,20 @@ Complete the browser sign-in when Grok requests authorization. Use `/mcps` to in
 
 ### Other clients
 
-Use the same server URL in a client that supports remote Streamable HTTP MCP and OAuth. See the setup guide for Claude, ChatGPT, Windsurf and VS Code instructions and the standalone CLI. Client feature support varies.
+Use the same server URL in a client that supports remote Streamable HTTP MCP and OAuth. Client setup for Claude, ChatGPT, Windsurf and VS Code is documented at https://foliyo.io/integrations. Client feature support varies.
+
+### Shell CLI
+
+This repository is connection configuration, not a CLI checkout. It has no `mcp/` package, and `foliyo@0.4.0` is not published on npm. Do not try to build 0.4.0 from this checkout. If a setup page still says to run `npm --prefix mcp install`, skip that section.
+
+The supported shell client is the hosted CLI at https://foliyo.io/cli.mjs. It identifies itself as Foliyo 0.4.0. Node 20 or newer is enough; no npm install is required:
+
+```sh
+curl -fsSL https://foliyo.io/cli.mjs -o foliyo.mjs
+node foliyo.mjs tools
+```
+
+`node foliyo.mjs tools` prints the live tool catalog without signing in. Sign-in, publish and doctor commands are documented at https://foliyo.io/integrations.
 
 ## Try it
 
@@ -102,7 +115,7 @@ Free includes unlimited published pages, basic view counts, PIN protection and F
 
 ## Authentication notes
 
-Tool discovery is public so directories can inspect capabilities. Private data and tool execution require authorization. Never place access tokens or client data in this repository or a public listing.
+A request to https://foliyo.io/mcp without a token returns 401 and points at Foliyo's OAuth metadata. A raw initialize does not list tools, so directories cannot inspect capabilities that way. The hosted CLI prints the live tool catalog without signing in: download https://foliyo.io/cli.mjs and run `node foliyo.mjs tools` (29 tools). Private data and tool execution require authorization. Never place access tokens or client data in this repository or a public listing.
 
 ## Plugin distribution and data access
 
