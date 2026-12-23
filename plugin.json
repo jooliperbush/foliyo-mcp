@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "foliyo",
+  "version": "1.0.1",
+  "description": "Create, brand, publish and track client-ready pages from your AI tools.",
+  "author": { "name": "Foliyo", "email": "hello@foliyo.io", "url": "https://foliyo.io" },
+  "homepage": "https://foliyo.io",
+  "repository": "https://github.com/jooliperbush/foliyo-mcp",
+  "license": "MIT",
+  "keywords": ["foliyo", "publishing", "reports", "proposals", "branding"]
+}
