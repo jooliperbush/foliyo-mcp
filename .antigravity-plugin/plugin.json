@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "foliyo",
+  "displayName": "Foliyo",
+  "version": "1.0.1",
+  "description": "Publish reports, proposals and presentations made with AI as branded client pages, update the same link, and see if it was opened.",
+  "logo": "assets/antigravity-logo.png",
+  "suggestedPrompts": [
+    "Create a Foliyo for this client proposal. Use the client's website as the design reference.",
+    "Update that Foliyo with the revised timeline.",
+    "Which of my Foliyos have been read?"
+  ],
+  "author": {
+    "name": "Foliyo",
+    "email": "hello@foliyo.io",
+    "url": "https://foliyo.io"
+  },
+  "homepage": "https://foliyo.io/integrations",
+  "repository": "https://github.com/jooliperbush/foliyo-mcp",
+  "license": "MIT",
+  "keywords": [
+    "foliyo",
+    "publishing",
+    "reports",
+    "proposals",
+    "presentations",
+    "branding",
+    "client pages",
+    "mcp"
+  ]
+}
