@@ -6,7 +6,19 @@ Create, brand, publish and track client-ready pages from your AI tools.
 
 Foliyo turns reports, proposals, research and updates into branded hosted pages. Choose a sender and a client design guide, publish a stable link, control access, update the page, and see engagement from your AI assistant.
 
-This repository contains public connection configuration and a usage skill for Foliyo's hosted service.
+This repository contains public connection configuration, a Foliyo publishing skill, and a client-deliverable review skill.
+
+## Skills
+
+### Client deliverable review
+
+[`skills/client-deliverable-review/SKILL.md`](skills/client-deliverable-review/SKILL.md) reviews a proposal, report, project update, or presentation before it goes to a client. It reconciles claims with source material, recalculates figures, flags leftover internal notes, and can refresh a recurring document for a new period.
+
+This skill works with pasted text, Markdown, or HTML. It does not need a Foliyo account, a connected MCP server, or network access. A small Python 3 scanner in the skill folder can check a local file for mechanical issues. The review does not publish, email, or contact anyone.
+
+### Foliyo publishing
+
+[`skills/foliyo/SKILL.md`](skills/foliyo/SKILL.md) creates, brands, publishes, updates, and reports on Foliyo pages. Publishing requires the hosted Foliyo MCP connection and a Foliyo account.
 
 ## Connect
 
@@ -17,7 +29,7 @@ This repository contains public connection configuration and a usage skill for F
 
 ### Claude plugin
 
-This repository bundles a Claude skill and the hosted Foliyo MCP connection. Public directory review is separate from installing it directly; no Anthropic verification or featured placement is claimed.
+This repository bundles the Foliyo skills and the hosted Foliyo MCP connection. Public directory review is separate from installing it directly; no Anthropic verification or featured placement is claimed.
 
 For Claude Code, install from this repository's marketplace:
 
@@ -100,6 +112,8 @@ node foliyo.mjs tools
 `node foliyo.mjs tools` prints the live tool catalog without signing in. Sign-in, publish and doctor commands are documented at https://foliyo.io/integrations.
 
 ## Try it
+
+> Review this client report against the source metrics before I send it.
 
 > Create a Foliyo for this client proposal. Use the client's website as the design reference.
 

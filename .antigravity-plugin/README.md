@@ -14,6 +14,7 @@ Foliyo turns reports, proposals, research and updates into branded hosted pages.
 
 - **Foliyo MCP server**: hosted, remote, Streamable HTTP at `https://foliyo.io/mcp`. Sign-in is OAuth with PKCE and dynamic client registration, so there is no API key to enter.
 - **Foliyo skill** (`skills/foliyo/SKILL.md`): guides the assistant through creating, branding, publishing, updating and checking Foliyo pages, including asking for the format, audience, brand, sender and access choices before publishing.
+- **Client deliverable review skill** (`skills/client-deliverable-review/SKILL.md`): reviews a proposal, report, update or presentation before delivery. This skill works without a Foliyo account and does not publish or contact anyone.
 
 ## Install
 
@@ -32,6 +33,8 @@ agy plugin install https://github.com/jooliperbush/foliyo-mcp
 Then open the Foliyo connection and complete the browser sign-in when Antigravity asks for authorization.
 
 ## Try it
+
+> Review this client report against the source metrics before I send it.
 
 > Create a Foliyo for this client proposal. Use the client's website as the design reference.
 
