@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "foliyo",
   "displayName": "Foliyo",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Publish reports, proposals and presentations made with AI as branded client pages, update the same link, and see if it was opened.",
   "logo": "assets/antigravity-logo.png",
   "suggestedPrompts": [

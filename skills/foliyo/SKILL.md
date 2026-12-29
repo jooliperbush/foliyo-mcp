@@ -8,6 +8,8 @@ compatibility: Requires the hosted Foliyo MCP connection at https://foliyo.io/mc
 
 Turn the user's work into a finished static document and a live Foliyo link. Keep the workflow in their current agent. Use the connected hosted server's schemas for exact arguments.
 
+If the user asks to review, check, or refresh a proposal, report, update, or presentation before delivery, use the `client-deliverable-review` skill first. That review does not publish, change sharing, or notify anyone.
+
 ## Prepare before composing
 
 For new work, call `prepare_foliyo` with all explicit choices already known from the brief. Follow `nextStep`, then call it again with all known choices after each answer. It is stateless. Use matching saved project context when available; a workspace default or a saved sender alone does not settle an unrelated client's brand. For updates call `get_page` and preserve existing settings instead of restarting onboarding.
